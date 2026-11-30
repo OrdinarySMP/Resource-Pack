@@ -255,6 +255,12 @@ Credits supplied by the pack maintainer take precedence over old embedded credit
 | [`item/decorations/signs/billboards/princess.png`](../assets/custom/textures/item/decorations/signs/billboards/princess.png) | Tolemor |
 | [`item/decorations/signs/billboards/ravager.png`](../assets/custom/textures/item/decorations/signs/billboards/ravager.png) | Tolemor |
 
+## item/decorations/trophies
+
+| Texture | Credit |
+| --- | --- |
+| [`item/decorations/trophies/christmas_wreath.png`](../assets/custom/textures/item/decorations/trophies/christmas_wreath.png) | [stephen](https://resourcepack.ai/gallery/christmas-wreath-2) |
+
 ## item/enchanted_books
 
 | Texture | Credit |
