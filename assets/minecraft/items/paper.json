@@ -1602,7 +1602,7 @@
                 "threshold": 1001,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/dorkyurchin"
+                    "model": "custom:item/decorations/plushies/players/dorkyurchin"
                 },
                 "owners": [
                     "DORKYURCHIN"
