@@ -1609,6 +1609,18 @@
                 ],
                 "name": "DorkyPlushieTM",
                 "category": "plushie"
+            },
+            {
+                "threshold": 1002,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/trophies/christmas_wreath"
+                },
+                "owners": [
+                    "@staff"
+                ],
+                "name": "ChristmasWreath",
+                "category": "trophy"
             }
         ]
     }
