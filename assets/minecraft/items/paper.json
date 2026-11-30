@@ -1597,6 +1597,18 @@
                 ],
                 "name": "RuneTotem",
                 "category": "rune"
+            },
+            {
+                "threshold": 1001,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/dorkyurchin"
+                },
+                "owners": [
+                    "DORKYURCHIN"
+                ],
+                "name": "DorkyPlushieTM",
+                "category": "plushie"
             }
         ]
     }

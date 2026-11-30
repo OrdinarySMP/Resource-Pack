@@ -170,6 +170,7 @@ Credits supplied by the pack maintainer take precedence over old embedded credit
 | [`item/decorations/plushies/dark_father_texture.png`](../assets/custom/textures/item/decorations/plushies/dark_father_texture.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
 | [`item/decorations/plushies/dolphin.png`](../assets/custom/textures/item/decorations/plushies/dolphin.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
 | [`item/decorations/plushies/donkey.png`](../assets/custom/textures/item/decorations/plushies/donkey.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
+| [`item/decorations/plushies/dorkyurchin.png`](../assets/custom/textures/item/decorations/plushies/dorkyurchin.png) | DORKYURCHIN |
 | [`item/decorations/plushies/drowned_texture.png`](../assets/custom/textures/item/decorations/plushies/drowned_texture.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
 | [`item/decorations/plushies/elder_guardian_texture.png`](../assets/custom/textures/item/decorations/plushies/elder_guardian_texture.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
 | [`item/decorations/plushies/emperor_texture.png`](../assets/custom/textures/item/decorations/plushies/emperor_texture.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
@@ -231,6 +232,7 @@ Credits supplied by the pack maintainer take precedence over old embedded credit
 | [`item/decorations/plushies/zombie.png`](../assets/custom/textures/item/decorations/plushies/zombie.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
 | [`item/decorations/plushies/zombie_villager_texture.png`](../assets/custom/textures/item/decorations/plushies/zombie_villager_texture.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
 | [`item/decorations/plushies/zombified_piglin_texture.png`](../assets/custom/textures/item/decorations/plushies/zombified_piglin_texture.png) | [Nog's Menagerie](https://mcmodels.net/vendors/24/nog/) (preserved model credit; texture artist not independently confirmed) |
+
 
 ## item/decorations/signs
 
