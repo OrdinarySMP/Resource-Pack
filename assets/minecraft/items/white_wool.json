@@ -50,7 +50,7 @@
                 "threshold": 6390504,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/allay"
+                    "model": "custom:item/decorations/plushies/mobs/allay"
                 },
                 "owners": [
                     "@public"
@@ -63,7 +63,7 @@
                 "threshold": 6390505,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/armadillo"
+                    "model": "custom:item/decorations/plushies/mobs/armadillo"
                 },
                 "owners": [
                     "@public"
@@ -76,7 +76,7 @@
                 "threshold": 6390506,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/axolotl"
+                    "model": "custom:item/decorations/plushies/mobs/axolotl"
                 },
                 "owners": [
                     "@public"
@@ -89,7 +89,7 @@
                 "threshold": 6390507,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/bat"
+                    "model": "custom:item/decorations/plushies/mobs/bat"
                 },
                 "owners": [
                     "@public"
@@ -102,7 +102,7 @@
                 "threshold": 6390508,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/bee"
+                    "model": "custom:item/decorations/plushies/mobs/bee"
                 },
                 "owners": [
                     "@public"
@@ -115,7 +115,7 @@
                 "threshold": 6390509,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/blaze"
+                    "model": "custom:item/decorations/plushies/mobs/blaze"
                 },
                 "owners": [
                     "@public"
@@ -128,7 +128,7 @@
                 "threshold": 6390510,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/breeze"
+                    "model": "custom:item/decorations/plushies/mobs/breeze"
                 },
                 "owners": [
                     "@public"
@@ -141,7 +141,7 @@
                 "threshold": 6390511,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/camel"
+                    "model": "custom:item/decorations/plushies/mobs/camel"
                 },
                 "owners": [
                     "@public"
@@ -154,7 +154,7 @@
                 "threshold": 6390512,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/cat"
+                    "model": "custom:item/decorations/plushies/mobs/cat"
                 },
                 "owners": [
                     "@public"
@@ -167,7 +167,7 @@
                 "threshold": 6390513,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/cave_spider"
+                    "model": "custom:item/decorations/plushies/mobs/cave_spider"
                 },
                 "owners": [
                     "@public"
@@ -180,7 +180,7 @@
                 "threshold": 6390514,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/chicken"
+                    "model": "custom:item/decorations/plushies/mobs/chicken"
                 },
                 "owners": [
                     "@public"
@@ -193,7 +193,7 @@
                 "threshold": 6390515,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/cow"
+                    "model": "custom:item/decorations/plushies/mobs/cow"
                 },
                 "owners": [
                     "@public"
@@ -206,7 +206,7 @@
                 "threshold": 6390516,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/creeper"
+                    "model": "custom:item/decorations/plushies/mobs/creeper"
                 },
                 "owners": [
                     "@public"
@@ -232,7 +232,7 @@
                 "threshold": 6390518,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/dolphin"
+                    "model": "custom:item/decorations/plushies/mobs/dolphin"
                 },
                 "owners": [
                     "@public"
@@ -245,7 +245,7 @@
                 "threshold": 6390519,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/donkey"
+                    "model": "custom:item/decorations/plushies/mobs/donkey"
                 },
                 "owners": [
                     "@public"
@@ -258,7 +258,7 @@
                 "threshold": 6390520,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/drowned"
+                    "model": "custom:item/decorations/plushies/mobs/drowned"
                 },
                 "owners": [
                     "@public"
@@ -271,7 +271,7 @@
                 "threshold": 6390521,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/elder_guardian"
+                    "model": "custom:item/decorations/plushies/mobs/elder_guardian"
                 },
                 "owners": [
                     "@public"
@@ -297,7 +297,7 @@
                 "threshold": 6390523,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/ender_dragon"
+                    "model": "custom:item/decorations/plushies/mobs/ender_dragon"
                 },
                 "owners": [
                     "@public"
@@ -310,7 +310,7 @@
                 "threshold": 6390524,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/enderman"
+                    "model": "custom:item/decorations/plushies/mobs/enderman"
                 },
                 "owners": [
                     "@public"
@@ -323,7 +323,7 @@
                 "threshold": 6390525,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/evoker"
+                    "model": "custom:item/decorations/plushies/mobs/evoker"
                 },
                 "owners": [
                     "@public"
@@ -336,7 +336,7 @@
                 "threshold": 6390526,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/fox"
+                    "model": "custom:item/decorations/plushies/mobs/fox"
                 },
                 "owners": [
                     "@public"
@@ -349,7 +349,7 @@
                 "threshold": 6390527,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/frog"
+                    "model": "custom:item/decorations/plushies/mobs/frog"
                 },
                 "owners": [
                     "@public"
@@ -362,7 +362,7 @@
                 "threshold": 6390528,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/ghast"
+                    "model": "custom:item/decorations/plushies/mobs/ghast"
                 },
                 "owners": [
                     "@public"
@@ -375,7 +375,7 @@
                 "threshold": 6390529,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/glow_squid"
+                    "model": "custom:item/decorations/plushies/mobs/glow_squid"
                 },
                 "owners": [
                     "@public"
@@ -388,7 +388,7 @@
                 "threshold": 6390530,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/goat"
+                    "model": "custom:item/decorations/plushies/mobs/goat"
                 },
                 "owners": [
                     "@public"
@@ -401,7 +401,7 @@
                 "threshold": 6390531,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/guardian"
+                    "model": "custom:item/decorations/plushies/mobs/guardian"
                 },
                 "owners": [
                     "@public"
@@ -414,7 +414,7 @@
                 "threshold": 6390532,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/hoglin"
+                    "model": "custom:item/decorations/plushies/mobs/hoglin"
                 },
                 "owners": [
                     "@public"
@@ -427,7 +427,7 @@
                 "threshold": 6390533,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/horse"
+                    "model": "custom:item/decorations/plushies/mobs/horse"
                 },
                 "owners": [
                     "@public"
@@ -440,7 +440,7 @@
                 "threshold": 6390534,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/husk"
+                    "model": "custom:item/decorations/plushies/mobs/husk"
                 },
                 "owners": [
                     "@public"
@@ -453,7 +453,7 @@
                 "threshold": 6390535,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/iron_golem"
+                    "model": "custom:item/decorations/plushies/mobs/iron_golem"
                 },
                 "owners": [
                     "@public"
@@ -466,7 +466,7 @@
                 "threshold": 6390536,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/llama"
+                    "model": "custom:item/decorations/plushies/mobs/llama"
                 },
                 "owners": [
                     "@public"
@@ -479,7 +479,7 @@
                 "threshold": 6390537,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/magma_cube"
+                    "model": "custom:item/decorations/plushies/mobs/magma_cube"
                 },
                 "owners": [
                     "@public"
@@ -492,7 +492,7 @@
                 "threshold": 6390538,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/mooshroom"
+                    "model": "custom:item/decorations/plushies/mobs/mooshroom"
                 },
                 "owners": [
                     "@public"
@@ -505,7 +505,7 @@
                 "threshold": 6390539,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/mule"
+                    "model": "custom:item/decorations/plushies/mobs/mule"
                 },
                 "owners": [
                     "@public"
@@ -518,7 +518,7 @@
                 "threshold": 6390540,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/panda"
+                    "model": "custom:item/decorations/plushies/mobs/panda"
                 },
                 "owners": [
                     "@public"
@@ -531,7 +531,7 @@
                 "threshold": 6390541,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/parrot"
+                    "model": "custom:item/decorations/plushies/mobs/parrot"
                 },
                 "owners": [
                     "@public"
@@ -544,7 +544,7 @@
                 "threshold": 6390542,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/phantom"
+                    "model": "custom:item/decorations/plushies/mobs/phantom"
                 },
                 "owners": [
                     "@public"
@@ -557,7 +557,7 @@
                 "threshold": 6390543,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/pig"
+                    "model": "custom:item/decorations/plushies/mobs/pig"
                 },
                 "owners": [
                     "@public"
@@ -570,7 +570,7 @@
                 "threshold": 6390544,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/piglin"
+                    "model": "custom:item/decorations/plushies/mobs/piglin"
                 },
                 "owners": [
                     "@public"
@@ -583,7 +583,7 @@
                 "threshold": 6390545,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/piglin_brute"
+                    "model": "custom:item/decorations/plushies/mobs/piglin_brute"
                 },
                 "owners": [
                     "@public"
@@ -596,7 +596,7 @@
                 "threshold": 6390546,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/pillager"
+                    "model": "custom:item/decorations/plushies/mobs/pillager"
                 },
                 "owners": [
                     "@public"
@@ -609,7 +609,7 @@
                 "threshold": 6390547,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/polar_bear"
+                    "model": "custom:item/decorations/plushies/mobs/polar_bear"
                 },
                 "owners": [
                     "@public"
@@ -622,7 +622,7 @@
                 "threshold": 6390548,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/pufferfish"
+                    "model": "custom:item/decorations/plushies/mobs/pufferfish"
                 },
                 "owners": [
                     "@public"
@@ -635,7 +635,7 @@
                 "threshold": 6390549,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/rabbit"
+                    "model": "custom:item/decorations/plushies/mobs/rabbit"
                 },
                 "owners": [
                     "@public"
@@ -648,7 +648,7 @@
                 "threshold": 6390550,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/ravager"
+                    "model": "custom:item/decorations/plushies/mobs/ravager"
                 },
                 "owners": [
                     "@public"
@@ -661,7 +661,7 @@
                 "threshold": 6390551,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/sheep"
+                    "model": "custom:item/decorations/plushies/mobs/sheep"
                 },
                 "owners": [
                     "@public"
@@ -674,7 +674,7 @@
                 "threshold": 6390552,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/shulker"
+                    "model": "custom:item/decorations/plushies/mobs/shulker"
                 },
                 "owners": [
                     "@public"
@@ -687,7 +687,7 @@
                 "threshold": 6390553,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/skeleton"
+                    "model": "custom:item/decorations/plushies/mobs/skeleton"
                 },
                 "owners": [
                     "@public"
@@ -700,7 +700,7 @@
                 "threshold": 6390554,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/skeleton_horse"
+                    "model": "custom:item/decorations/plushies/mobs/skeleton_horse"
                 },
                 "owners": [
                     "@public"
@@ -713,7 +713,7 @@
                 "threshold": 6390555,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/slime"
+                    "model": "custom:item/decorations/plushies/mobs/slime"
                 },
                 "owners": [
                     "@public"
@@ -726,7 +726,7 @@
                 "threshold": 6390556,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/sniffer"
+                    "model": "custom:item/decorations/plushies/mobs/sniffer"
                 },
                 "owners": [
                     "@public"
@@ -739,7 +739,7 @@
                 "threshold": 6390557,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/spider"
+                    "model": "custom:item/decorations/plushies/mobs/spider"
                 },
                 "owners": [
                     "@public"
@@ -752,7 +752,7 @@
                 "threshold": 6390558,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/squid"
+                    "model": "custom:item/decorations/plushies/mobs/squid"
                 },
                 "owners": [
                     "@public"
@@ -778,7 +778,7 @@
                 "threshold": 6390560,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/stray"
+                    "model": "custom:item/decorations/plushies/mobs/stray"
                 },
                 "owners": [
                     "@public"
@@ -791,7 +791,7 @@
                 "threshold": 6390561,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/strider"
+                    "model": "custom:item/decorations/plushies/mobs/strider"
                 },
                 "owners": [
                     "@public"
@@ -804,7 +804,7 @@
                 "threshold": 6390562,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/trader_llama"
+                    "model": "custom:item/decorations/plushies/mobs/trader_llama"
                 },
                 "owners": [
                     "@public"
@@ -817,7 +817,7 @@
                 "threshold": 6390563,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/turtle"
+                    "model": "custom:item/decorations/plushies/mobs/turtle"
                 },
                 "owners": [
                     "@public"
@@ -830,7 +830,7 @@
                 "threshold": 6390564,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/vex"
+                    "model": "custom:item/decorations/plushies/mobs/vex"
                 },
                 "owners": [
                     "@public"
@@ -843,7 +843,7 @@
                 "threshold": 6390565,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/villager"
+                    "model": "custom:item/decorations/plushies/mobs/villager"
                 },
                 "owners": [
                     "@public"
@@ -856,7 +856,7 @@
                 "threshold": 6390566,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/vindicator"
+                    "model": "custom:item/decorations/plushies/mobs/vindicator"
                 },
                 "owners": [
                     "@public"
@@ -869,7 +869,7 @@
                 "threshold": 6390567,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/wandering_trader"
+                    "model": "custom:item/decorations/plushies/mobs/wandering_trader"
                 },
                 "owners": [
                     "@public"
@@ -882,7 +882,7 @@
                 "threshold": 6390568,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/warden"
+                    "model": "custom:item/decorations/plushies/mobs/warden"
                 },
                 "owners": [
                     "@public"
@@ -895,7 +895,7 @@
                 "threshold": 6390569,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/witch"
+                    "model": "custom:item/decorations/plushies/mobs/witch"
                 },
                 "owners": [
                     "@public"
@@ -908,7 +908,7 @@
                 "threshold": 6390570,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/wither"
+                    "model": "custom:item/decorations/plushies/mobs/wither"
                 },
                 "owners": [
                     "@public"
@@ -921,7 +921,7 @@
                 "threshold": 6390571,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/wither_skeleton"
+                    "model": "custom:item/decorations/plushies/mobs/wither_skeleton"
                 },
                 "owners": [
                     "@public"
@@ -934,7 +934,7 @@
                 "threshold": 6390572,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/wolf"
+                    "model": "custom:item/decorations/plushies/mobs/wolf"
                 },
                 "owners": [
                     "@public"
@@ -960,7 +960,7 @@
                 "threshold": 6390574,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/zoglin"
+                    "model": "custom:item/decorations/plushies/mobs/zoglin"
                 },
                 "owners": [
                     "@public"
@@ -973,7 +973,7 @@
                 "threshold": 6390575,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/zombie"
+                    "model": "custom:item/decorations/plushies/mobs/zombie"
                 },
                 "owners": [
                     "@public"
@@ -986,7 +986,7 @@
                 "threshold": 6390576,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/zombie_villager"
+                    "model": "custom:item/decorations/plushies/mobs/zombie_villager"
                 },
                 "owners": [
                     "@public"
@@ -999,7 +999,7 @@
                 "threshold": 6390577,
                 "model": {
                     "type": "model",
-                    "model": "custom:item/decorations/plushies/zombified_piglin"
+                    "model": "custom:item/decorations/plushies/mobs/zombified_piglin"
                 },
                 "owners": [
                     "@public"
