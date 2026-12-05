@@ -1621,6 +1621,128 @@
                 ],
                 "name": "ChristmasWreath",
                 "category": "trophy"
+            },
+            {
+                "threshold": 1003,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/hudscraft"
+                },
+                "owners": [
+                    "HudsCraft",
+                    "M3raluna"
+                ],
+                "name": "HudsCraft",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1004,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/m3raluna"
+                },
+                "owners": [
+                    "HudsCraft",
+                    "M3raluna"
+                ],
+                "name": "M3raluna",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1005,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/mrcookieprincess"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "MrCookiePrincess",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1006,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/mrcookieprincess_christmas"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "MrCookiePrincessChristmas",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1007,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/padbro"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "PadBro",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1008,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/padbro_astronaut"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "PadBroAstronaut",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1009,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/padbro_christmas"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "PadBroChristmas",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1010,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/xkellfeine"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "xKellfeine",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1011,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/xkellfeine_astronaut"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "xKellfeineAstronaut",
+                "category": "plushie"
+            },
+            {
+                "threshold": 1012,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/decorations/plushies/players/xkellfeine_christmas"
+                },
+                "owners": [
+                    "MrCookiePrincess"
+                ],
+                "name": "xKellfeineChristmas",
+                "category": "plushie"
             }
         ]
     }
