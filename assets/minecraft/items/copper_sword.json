@@ -354,6 +354,18 @@
                 ],
                 "name": "Frost",
                 "category": "equipment"
+            },
+            {
+                "threshold": 1003,
+                "model": {
+                    "type": "model",
+                    "model": "custom:item/equipment/sets/sakura/sakura_sword"
+                },
+                "owners": [
+                    "IamLolda"
+                ],
+                "name": "Sakura",
+                "category": "equipment"
             }
         ]
     }
