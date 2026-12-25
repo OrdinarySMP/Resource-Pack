@@ -446,6 +446,16 @@ Credits supplied by the pack maintainer take precedence over old embedded credit
 | --- | --- |
 | [`item/equipment/sets/huntrix/rumi_sword.png`](../assets/custom/textures/item/equipment/sets/huntrix/rumi_sword.png) | xKellfeine |
 
+## item/equipment/sets/sakura
+
+| Texture | Credit |
+| --- | --- |
+| [`item/equipment/sets/sakura/sakura_axe.png`](../assets/custom/textures/item/equipment/sets/sakura/sakura_axe.png) | [Wender](https://www.curseforge.com/minecraft/texture-packs/cherry-blossom-sakura-tools) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); files renamed, model texture paths changed) |
+| [`item/equipment/sets/sakura/sakura_hoe.png`](../assets/custom/textures/item/equipment/sets/sakura/sakura_hoe.png) | [Wender](https://www.curseforge.com/minecraft/texture-packs/cherry-blossom-sakura-tools) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); files renamed, model texture paths changed) |
+| [`item/equipment/sets/sakura/sakura_pickaxe.png`](../assets/custom/textures/item/equipment/sets/sakura/sakura_pickaxe.png) | [Wender](https://www.curseforge.com/minecraft/texture-packs/cherry-blossom-sakura-tools) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); files renamed, model texture paths changed) |
+| [`item/equipment/sets/sakura/sakura_shovel.png`](../assets/custom/textures/item/equipment/sets/sakura/sakura_shovel.png) | [Wender](https://www.curseforge.com/minecraft/texture-packs/cherry-blossom-sakura-tools) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); files renamed, model texture paths changed) |
+| [`item/equipment/sets/sakura/sakura_sword.png`](../assets/custom/textures/item/equipment/sets/sakura/sakura_sword.png) | [Wender](https://www.curseforge.com/minecraft/texture-packs/cherry-blossom-sakura-tools) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); files renamed, model texture paths changed) |
+
 ## item/equipment/sets/salat
 
 | Texture | Credit |
