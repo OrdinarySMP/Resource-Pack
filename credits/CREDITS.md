@@ -45,6 +45,8 @@ Credits supplied by the pack maintainer take precedence over old embedded credit
 | [`block/hats/dracatys_hat.png`](../assets/custom/textures/block/hats/dracatys_hat.png) | Suhatsu |
 | [`block/hats/kiara_hat.png`](../assets/custom/textures/block/hats/kiara_hat.png) | Suhatsu |
 | [`block/hats/mohawk.png`](../assets/custom/textures/block/hats/mohawk.png) | Suhatsu |
+| [`block/hats/new_year_2027_sparkles.png`](../assets/custom/textures/block/hats/new_year_2027_sparkles.png) | PadBro |
+| [`block/hats/new_year_2027_headband.png`](../assets/custom/textures/block/hats/new_year_2027_headband.png) | PadBro |
 | [`block/hats/spingus_axolotl_hat.png`](../assets/custom/textures/block/hats/spingus_axolotl_hat.png) | SpingusTheGuy |
 | [`block/hats/spingus_cowboy_hat.png`](../assets/custom/textures/block/hats/spingus_cowboy_hat.png) | SpingusTheGuy |
 | [`block/hats/suhatsu_blink.png`](../assets/custom/textures/block/hats/suhatsu_blink.png) | Suhatsu |
