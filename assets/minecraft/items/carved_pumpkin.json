@@ -985,6 +985,19 @@
                 "name": "ChristmasHat",
                 "display_name": "Christmas Hat",
                 "category": "hat"
+            },
+            {
+                "threshold": 1001,
+                "model": {
+                    "type": "model",
+                    "model": "custom:block/hats/new_year_2027_headband"
+                },
+                "owners": [
+                    "@public"
+                ],
+                "name": "NewYear2027Headband",
+                "display_name": "New Year 2027 Headband",
+                "category": "hat"
             }
         ]
     }
