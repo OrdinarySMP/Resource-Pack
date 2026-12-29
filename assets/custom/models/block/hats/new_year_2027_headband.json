@@ -1,6 +1,5 @@
 {
 	"format_version": "26.3",
-	"credit": "Made by MrCookiePrincess with Blockbench ",
 	"parent": "minecraft:block/carved_pumpkin",
 	"ambientocclusion": false,
 	"texture_size": [32, 32],
